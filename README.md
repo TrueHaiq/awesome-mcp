@@ -219,6 +219,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
 - <img src="https://www.chargebee.com/static/resources/brand/favicon.png" height="14"> [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - MCP Server that connects AI agents to [Chargebee platform](https://www.chargebee.com).
+- <img src="https://okdocai.com/favicon.ico" height="14"/> [OKDOC AI](https://okdocai.com/)<sup><sup>⭐</sup></sup> - Official hosted MCP for e-signature and document automation: create, send, track and sign documents with payments
 - <img src="https://cdn.simpleicons.org/stripe" height="14"/> [Stripe](https://github.com/stripe/agent-toolkit/tree/main)<sup><sup>⭐</sup></sup> - Allows you to integrate with Stripe APIs
 
 <br />
@@ -229,8 +230,8 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
+- <img src="https://tzedek.me/favicon.ico" height="14"/> [Learn AI with Yaakov Tzedek](https://github.com/YaakovTzedek/tzedek-ai-mcp)<sup><sup>⭐</sup></sup> - Official public, no-auth, read-only hosted MCP for practical AI guides, courses, learning paths and latest AI news from tzedek.me
 
-<br />
 
 ### 🤖 <a name="ai-services"></a>AI Services
 
