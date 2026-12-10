@@ -229,6 +229,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
+- <img src="https://rynelabs.com/favicon.svg" height="14"/> [SF Tech Events (Luma)](https://github.com/KishSiva/luma-events-mcp) - Search upcoming San Francisco tech events from Luma by keyword, topic, date and price (hosted remote server, no API key)
 
 <br />
 
