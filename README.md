@@ -261,6 +261,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 - <img src="https://cdn.simpleicons.org/slack/E01E5A" height="14"/> [Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) - Slack workspace integration for channel management and messaging
 
 <br />
+- <img src="https://www.google.com/s2/favicons?domain=mcpmails.com&sz=64" height="14"/> [MCPMails](https://github.com/FlicLabs/mcpmails-mcp)<sup><sup>⭐</sup></sup> - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`, 85+ tools) for real physical USPS mail (postcards, First-Class letters, Certified Mail + Electronic Return Receipt, checks, bulk CSV, EDDM drops) and bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC.
 
 ### ☁ <a name="cloud-storage"></a>Cloud Storage
 
