@@ -229,6 +229,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
+- <img src="https://healthvietnam.com/favicon.ico" height="14"/> [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) offering 8-language medical search, a 2-level medical knowledge graph, and 13 WHO Asia-Pacific clinical calculators.
 
 <br />
 
