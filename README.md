@@ -119,6 +119,8 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 <br />
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted context plane for coding agents: persistent memory linked to indexed code symbols with automatic stale-memory detection, code index, document search, and run history over Streamable HTTP MCP.
+
 ### 📂 <a name="file-systems"></a>File Systems
 
 > Provides direct access to local file systems with configurable permissions. Enables AI models to read, write, and manage files within specified directories.
