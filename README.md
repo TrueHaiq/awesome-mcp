@@ -161,6 +161,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 - <img src="https://www.svgrepo.com/show/475634/amazon-color.svg" height="14"/> [Amazon Product Advertising](https://github.com/jademind/mcp-amazon-paapi) - Wraps Amazon’s Product Advertising API 5.0, providing keyword search and ASIN lookup endpoints that return products with your Associate partner-tagged URLs.
 
 <br />
+- <img src="https://traxy.ai/icon-512.png" height="14"/> [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams. traxy agents find the buyers already talking about what you sell. Find B2B leads, run ICP prospecting MCP workflows, and launch LinkedIn & email outbound via OAuth remote MCP (`https://api.traxy.ai/api/v1/mcp`).
 
 ### 🔄 <a name="version-control"></a>Version Control
 
