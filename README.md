@@ -127,6 +127,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 - <img src="https://cdn.simpleicons.org/files/4CAF50" height="14"/> [Backup](https://github.com/hexitex/MCP-Backup-Server) - Provides file and folder backup and restoration capabilities for AI agents and code editing tools
 - <img src="https://cdn.simpleicons.org/files/2196F3" height="14"/> [FileSystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)<sup><sup>1</sup></sup> - Direct local file system access
 - <img src="https://cdn.simpleicons.org/files/4A90E2" height="14"/> [FileSystem](https://github.com/mark3labs/mcp-filesystem-server)<sup><sup>2</sup></sup> - Golang implementation for local file system access
+- <img src="https://cdn.simpleicons.org/files/0F172A" height="14"/> [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) - Read-only, zero-dependency MIT MCP server (`io.github.Sophon-LLC/sophon-mcp` on the Official MCP Registry) for offline auditing of PDF black-box redaction leaks, residual metadata, and open voice-agent benchmarks.
 
 <br />
 
