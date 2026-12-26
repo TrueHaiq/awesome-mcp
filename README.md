@@ -276,6 +276,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 - <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="14"/> [Cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) - Integration with Cloudflare services including Workers, KV, R2, and D1
 - <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="14"/> [Kubernetes](https://github.com/strowk/mcp-k8s-go) - Kubernetes cluster operations through MCP
+- <img src="https://apidly.com/brand/apidly-logo-512.png" height="14"/> [Apidly Cloud](https://github.com/apidly-ltd/apidly-mcp) - MCP server to launch and manage GPU servers on Apidly Cloud
 
 <br />
 
