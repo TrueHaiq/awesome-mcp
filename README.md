@@ -217,6 +217,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 > Financial data and cryptocurrency information services.
 
+- <img src="https://github.com/na77tech-creator.png" height="14"/> [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Free Korean stock end-of-day closes and DART disclosures for AI agents via remote MCP (https://mcp.aikstockdata.com/mcp); no signup or API key, not real-time.
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
 - <img src="https://www.chargebee.com/static/resources/brand/favicon.png" height="14"> [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - MCP Server that connects AI agents to [Chargebee platform](https://www.chargebee.com).
 - <img src="https://cdn.simpleicons.org/stripe" height="14"/> [Stripe](https://github.com/stripe/agent-toolkit/tree/main)<sup><sup>⭐</sup></sup> - Allows you to integrate with Stripe APIs
