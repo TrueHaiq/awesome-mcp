@@ -227,6 +227,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 > Access to research papers, genetic data, and specialized datasets.
 
+- <img src="https://raw.githubusercontent.com/robertkeus/altworthy-mcp/main/icon-512.png" height="14"/> [Altworthy](https://github.com/robertkeus/altworthy-mcp)<sup><sup>⭐</sup></sup> - Search a dataset of software alternatives and compare ownership, pricing and licensing with dated sources.
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
 
