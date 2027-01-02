@@ -229,6 +229,7 @@ Each listed server is carefully reviewed to ensure it provides value to the MCP 
 
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
+- <img src="https://iplmanufacturer.com/images/logos/ishine-logo.webp" height="14"/> [iShine B2B MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - Hosted Streamable HTTP MCP server with B2B sourcing data for home-use IPL and LED light-therapy devices: 10 keyless read-only tools, 2 keyless tools that forward buyer contact details to the vendor with explicit consent, and 2 tools that need a vendor-issued key.
 
 <br />
 
